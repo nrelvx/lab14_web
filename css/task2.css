@@ -1,0 +1,46 @@
+.main { padding: 0; }
+
+/* Рядок займає весь екран, блоки заповнюють вільний простір */
+.main > .row { min-height: 100vh; }
+
+.block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 120px;
+  border: 1px solid #ccc;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* >= 1200px */
+@media (min-width: 1200px) {
+  .b1 { background: #4f81bd; }
+  .b2 { background: #ffc000; }
+  .b3 { background: #c00000; }
+  .block { font-size: 4rem; }
+}
+
+/* 992px - 1199px */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .b1 { background: #4f81bd; }
+  .b2 { background: #ffc000; }
+  .b3 { background: #c00000; }
+  .block { font-size: 3.5rem; }
+}
+
+/* 768px - 991px */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .b1 { background: #4f81bd; }
+  .b2 { background: #ffc000; }
+  .b3 { background: #c00000; }
+  .block { font-size: 3rem; }
+}
+
+/* <= 767px */
+@media (max-width: 767.98px) {
+  .b1 { background: #4f81bd; }
+  .b2 { background: #ffc000; }
+  .b3 { background: #c00000; }
+  .block { font-size: 2.2rem; }
+}
